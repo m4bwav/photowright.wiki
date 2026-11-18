@@ -1,0 +1,29 @@
+photowright has no 1.0 yet; every release so far added commands or flags. The full record is the [CHANGELOG](https://github.com/m4bwav/photowright/blob/main/CHANGELOG.md). Tagged GitHub releases start at 0.21.0; earlier versions are changelog entries only.
+
+| Version | Date | What came in |
+|---|---|---|
+| 0.25.0 | 2026-11-18 | `decompose`: split an image into RGBA layers (Qwen-Image-Layered, rung 3; own k-means colour split, rung 1) |
+| 0.24.0 | 2026-11-18 | `relight --keep-detail SIGMA`: keep the source's detail, take only the lighting |
+| 0.23.0 | 2026-11-18 | `relight` by prompt and light direction (IC-Light and Depth Anything V2 Small, rung 3) |
+| 0.22.0 | 2026-11-18 | `trace --speckle --blur --stack --no-background --scans`; `export --units mm\|in` with a matching viewBox; SVG arcs read exactly |
+| 0.21.0 | 2026-11-18 | PDF, EPS and video frame inputs (`doc.pdf[2]`, `clip.mp4[48]`); `frames` |
+| 0.20.0 | 2026-11-18 | `camraw`; HEIC, JXL and camera raw input; `inspect --c2pa-verify` |
+| 0.19.0 | 2026-11-18 | `autoalign --model`; `hdrmerge --response recover`; layered TIFF; Content Credentials detection; `lensprofile` |
+| 0.18.0 | 2026-11-18 | `hdrmerge`, `hdrtone`, `autoalign`, `lasso`, `vpclone`, `widefix`, `comps`, `assets` |
+| 0.17.0 | 2026-11-18 | `caextend`, `shake`, `indexed`, `layerstyle --satin`, `run --upto` |
+| 0.16.0 | 2026-11-18 | `gradient`, `pattern`, `layerstyle`, `blendif`, `replacecolor`, `focusarea`, `erase`, `bucket` |
+| 0.15.0 | 2026-11-18 | `blurgallery --iris/--path`, `filtergallery`, `paint`, `camove`, `export-layers`, `cropstraighten` |
+| 0.14.0 | 2026-11-18 | `variables`, `blurgallery`, `fibers`, `deinterlace`, `ntsc`, more `liquify` modes |
+| 0.13.0 | 2026-11-18 | `apply-image`, `fx`, `lensblur`, `liquify`, `filter --kernel`, `canvas --reveal-all` |
+| 0.12.0 | 2026-11-18 | `warpfx`, `stylize`, `blurfx`, `tonebrush` |
+| 0.11.0 | 2026-11-18 | `grade`, `detail`, `distort`, `pixelate` |
+| 0.10.0 | 2026-11-18 | `tone`, `effect`, `canvas` |
+| 0.9.0 | 2026-11-18 | `filter`, `color` |
+| 0.8.0 | 2026-11-17 | `bridge` to GIMP, Krita, Photopea and Photoshop |
+| 0.7.x | 2026-11-17 and 18 | Szeliski proposals; `fill --model qwen-edit`; stack and stitch recipes replay after the job folder moves |
+| 0.6.0 | 2026-11-17 | rung 3 routes through a local ComfyUI |
+| 0.5.0 | 2026-11-17 | the plugin, its skill and evals |
+
+## Upgrading
+
+Update the plugin with Claude Code's plugin commands, or pull the clone. Recipe files carry `"version": 1` and no release has changed that format. Older versions were not run for this page; upgrades between them were not tested.
