@@ -2,6 +2,7 @@ photowright has no 1.0 yet; every release so far added commands or flags. The fu
 
 | Version | Date | What came in |
 |---|---|---|
+| 0.25.2 | 2026-11-18 | The SVG reader accepts percent lengths on `rect` (`width="100%"`), so `vcheck` reads SVGs from lineart-trace and other tracers that write a full-size background |
 | 0.25.1 | 2026-11-18 | `decompose` adds a note naming layers hidden under an opaque layer and empty layers |
 | 0.25.0 | 2026-11-18 | `decompose`: split an image into RGBA layers (Qwen-Image-Layered, rung 3; own k-means colour split, rung 1) |
 | 0.24.0 | 2026-11-18 | `relight --keep-detail SIGMA`: keep the source's detail, take only the lighting |

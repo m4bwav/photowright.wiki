@@ -1,6 +1,6 @@
 photowright is a Claude Code plugin for Photoshop-like work on images you already have, and for tracing them to vectors. It is one skill plus a command-line tool, `phw.py`, that needs Python with Pillow and NumPy. Free tools come first and its own code before those. Photoshop is never required.
 
-This wiki describes version 0.25.1. Every command output on these pages was printed by the v0.25.0 tag (0.25.1 only adds decompose warnings), run on the test images in `tests/fixtures/` (`dark-photo.jpg`, 320 x 240; `logo.png`, 256 x 256; `poster.psd`, two layers).
+This wiki describes version 0.25.2. Every command output on these pages was printed by the v0.25.0 tag (0.25.1 only adds decompose warnings, 0.25.2 a fix to the SVG reader), run on the test images in `tests/fixtures/` (`dark-photo.jpg`, 320 x 240; `logo.png`, 256 x 256; `poster.psd`, two layers).
 
 ## The smallest example
 
