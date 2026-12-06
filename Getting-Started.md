@@ -1,8 +1,13 @@
+New to this? Do these in order, skipping any you already have.
+
 ## What you need
 
-- Python 3 with Pillow and NumPy. These pages were run on Python 3.14.6, Pillow 12.3.0 and NumPy 2.5.2.
-- Optional, used when present and reported when absent: OpenCV, SciPy, scikit-image, psd-tools, VTracer, Inkscape, GIMP, Krita, ffmpeg, Ghostscript, pdftoppm or mutool, rawpy, pillow-heif, pillow-jxl-plugin, c2patool. See [Tool rungs](Tool-Rungs).
-- Optional: a local ComfyUI server for the model routes (rung 3).
+1. Python 3.9 or later with Pillow and NumPy. Skip if `python --version` prints 3.9 or later and `python -c "import numpy, PIL"` prints nothing; otherwise see [Install Python](Install-Python). These pages were run on Python 3.14.6, Pillow 12.3.0 and NumPy 2.5.2.
+2. Optional, used when present and reported when absent: OpenCV, SciPy, scikit-image, VTracer, Inkscape, GIMP and more. See [Optional tools](Optional-Tools).
+3. Optional: a local ComfyUI server for the model routes ([Install ComfyUI](Install-ComfyUI)).
+4. The plugin, as below.
+
+Stuck? See [Troubleshooting](Troubleshooting).
 
 ## Install the plugin
 

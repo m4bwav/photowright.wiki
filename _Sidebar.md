@@ -1,8 +1,15 @@
 [Home](Home)
 
-Using it
+Setup
 
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Optional tools](Optional-Tools)
+- [Install ComfyUI](Install-ComfyUI)
+- [Troubleshooting](Troubleshooting)
+
+Using it
+
 - [Commands](Commands)
 - [How recipes work](How-Recipes-Work)
 - [Tracing to vectors](Tracing-to-Vectors)
