@@ -11,6 +11,7 @@ Setup
 Using it
 
 - [Commands](Commands)
+- [Command list](Command-List)
 - [How recipes work](How-Recipes-Work)
 - [Tracing to vectors](Tracing-to-Vectors)
 - [Tool rungs](Tool-Rungs)
