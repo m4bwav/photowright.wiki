@@ -1,4 +1,4 @@
-`phw.py` has 86 commands in 0.25.0. `python scripts/phw.py -h` lists them all with one line each, and `python scripts/phw.py COMMAND -h` gives a command's flags. This page groups them and shows the common ones run for real.
+`phw.py` has 90 commands in 0.34.0. `python scripts/phw.py -h` lists them all with one line each, the [command list](Command-List) shows every option, and `python scripts/phw.py COMMAND -h` gives a command's flags. This page groups them and shows the common ones run for real.
 
 ## Global options
 
@@ -9,6 +9,8 @@
 | `--version` | print the version |
 
 They go before the command name: `phw.py --rung-max 1 cutout logo.png`.
+
+A value may start with a minus: `fx photo.png -o lit.png --light -200,20,60`. Versions before 0.34.0 on Python 3.13 or older need an equals sign there (`--light=-200,20,60`).
 
 ## Flags most edit commands share
 
@@ -23,11 +25,12 @@ They go before the command name: `phw.py --rung-max 1 cutout logo.png`.
 
 | Group | Commands |
 |---|---|
-| Look and explain | `doctor`, `inspect`, `explain`, `diff`, `sheet` |
+| Look and explain | `doctor`, `inspect`, `explain`, `diff`, `sheet`, `drift` (scores a chain of edits against the first picture) |
+| Sort a folder | `pixelart` (finds pixel art), `photo` (finds real photographs); both only report until you add `--move-to DIR --apply`, and `--undo` puts the files back |
 | Adjust and convert | `adjust`, `convert`, `crop`, `resize`, `rotate`, `sharpen`, `denoise`, `tone`, `grade`, `color`, `detail`, `camraw`, `indexed`, `hdrtone`, `hdrmerge` |
 | Select and mask | `select`, `mask`, `cutout`, `lasso`, `focusarea`, `replacecolor` |
 | Retouch | `heal`, `clone`, `fill`, `remove`, `restore`, `camove`, `caextend`, `vpclone`, `shake`, `erase`, `bucket`, `tonebrush`, `paint` |
-| Transform and merge | `warp`, `perspective`, `upscale`, `relight`, `stack`, `stitch`, `autoalign`, `widefix`, `lensprofile`, `liquify`, `distort`, `warpfx`, `canvas`, `cropstraighten` |
+| Transform and merge | `warp`, `perspective`, `upscale`, `relight`, `stack`, `stitch`, `autoalign`, `widefix`, `lensprofile`, `liquify`, `distort`, `warpfx`, `canvas`, `cropstraighten`, `facade` (a wall texture in metres from 360 degree panoramas) |
 | Filters | `filter`, `effect`, `pixelate`, `stylize`, `blurfx`, `blurgallery`, `lensblur`, `fx`, `fibers`, `deinterlace`, `ntsc`, `filtergallery`, `gradient`, `pattern`, `apply-image` |
 | Layers and files | `layers`, `decompose`, `open`, `save`, `layerstyle`, `blendif`, `export-layers`, `comps`, `assets`, `variables`, `frames`, `bridge` |
 | Vectors | `trace`, `vcheck`, `simplify`, `export` ([Tracing to vectors](Tracing-to-Vectors)) |
@@ -108,6 +111,14 @@ tool: ['Pillow']
 ```
 
 `diff A B` writes a heatmap and reports how much changed and where; an example is on [How recipes work](How-Recipes-Work).
+
+## Compare two versions of a drawing or scan
+
+`diff OLD NEW --ink` shows ink that was removed in red, added in blue and kept in grey, and prints the pixel counts and a box for each region. `--align 4` first finds a whole-pixel shift of up to 4 pixels, which a second scan of the same sheet needs. An edit within one pixel of ink that was there before is taken for scan noise; `--tolerance 0` shows it on clean exports. New in 0.31.0.
+
+## Split a picture into layers and keep its own background
+
+`decompose IMG --layers 3 -o out.psd` asks a local model (Qwen-Image-Layered through [ComfyUI](Install-ComfyUI)) for the layers. The model repaints the whole background, so texture far from the subject changes too. `--keep-source` puts the picture's own pixels back everywhere except under the lifted subjects and a shadow the model removed; a number after it sets how many pixels round the subject still come from the model. New in 0.34.0. No output is shown because it needs the model.
 
 ## Look up a term
 

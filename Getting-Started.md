@@ -15,7 +15,7 @@ Stuck? See [Troubleshooting](Troubleshooting).
 claude plugin marketplace add m4bwav/photowright
 claude plugin install photowright@photowright
 ```
-<!-- outputs: skip (plugin install was not run for this wiki; the CLI was run from the v0.25.0 tag) -->
+<!-- outputs: skip (plugin install was not run for this wiki; the CLI was run from the v0.34.0 tag) -->
 
 The skill then runs `phw.py` from the plugin's own folder (`<plugin root>/scripts/phw.py`). You can also clone the repository and run `python scripts/phw.py` from the clone; that is how the examples on these pages were run.
 
@@ -26,7 +26,7 @@ python scripts/phw.py --version
 ```
 
 ```text
-0.25.0
+0.34.0
 ```
 
 `doctor` lists the Python modules, the programs it found on PATH, and which rung each feature group will use on this machine:
@@ -38,7 +38,7 @@ python scripts/phw.py doctor
 
 ```text
 command: doctor
-version: 0.25.0
+version: 0.34.0
 rung_max: 9
 modules:
   python: 3.14.6

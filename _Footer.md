@@ -1,1 +1,1 @@
-This wiki describes photowright 0.25.2 and was last updated on 2026-12-06. MIT licensed. Report problems in the [issues](https://github.com/m4bwav/photowright/issues). The [command list](Command-List) is from 0.34.0.
+This wiki describes photowright 0.34.0 and was last updated on 2026-12-22. MIT licensed. Report problems in the [issues](https://github.com/m4bwav/photowright/issues). The [command list](Command-List) is generated from it.

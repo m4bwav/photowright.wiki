@@ -15,7 +15,7 @@ PHW_RUNG_MAX=1 python -m unittest discover -s tests
 ```
 <!-- outputs: skip (counts quoted below) -->
 
-`PHW_SKIP_GIMP=1` skips the GIMP check. On the v0.25.0 tag with `PHW_SKIP_GIMP=1` the suite ran 292 tests in 79 seconds: OK, 3 skipped. The live ComfyUI tests skip when the server is busy or slow to answer.
+`PHW_SKIP_GIMP=1` skips the GIMP check. For 0.34.0 the suite ran 356 tests: OK. The live ComfyUI tests skip when the server is busy or slow to answer.
 
 ## Skill evals
 
