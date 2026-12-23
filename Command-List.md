@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `phw.py` 0.34.0, printed from the tool's own help.
+Every command of `phw.py` 0.34.1, printed from the tool's own help.
 
 | command | what it does |
 |---|---|

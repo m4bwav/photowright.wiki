@@ -29,7 +29,7 @@ Not for critiquing or ranking images (artwright), pixel art and sprites (pixelwr
 
 - [Getting started](Getting-Started): install, the doctor check, the first edit.
 - [Commands](Commands): the command groups, common flags, worked transcripts.
-- [Command list](Command-List): every command of `phw.py` 0.34.0 with its options, from the tool's own help.
+- [Command list](Command-List): every command of `phw.py` 0.34.1 with its options, from the tool's own help.
 - [How recipes work](How-Recipes-Work): recipe files, replay, history snapshots, batch over a folder.
 - [Tracing to vectors](Tracing-to-Vectors): `trace`, `vcheck`, `simplify`, `export` for SVG, PDF, EPS and DXF.
 - [Tool rungs](Tool-Rungs): own code, free tools, local models; `--rung-max`; the environment variables.
